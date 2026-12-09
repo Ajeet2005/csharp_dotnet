@@ -22,51 +22,13 @@ For installation instructions, see [C# and .NET Setup](week1/CSharp-DotNet-Setup
 
 ## Learning roadmap
 
-| Week | Topics | Learning material |
-| --- | --- | --- |
-| 1 | C# and .NET introduction, setup, first programs | [Lecture notes](week1/Week%201%20Lecture%20Notes.md), [setup guide](week1/CSharp-DotNet-Setup.md), [syntax cheatsheet for Java programmers](week1/CSharp-Java-Syntax-Cheatsheet.md), [workshop](week1/Workshop%201%20-%20Personal%20Details%20and%20Motivational%20Quote.md) |
-| 2 | C# syntax, variables, data types, strings, arrays, and generic collections | [Lecture notes](week2/Week%202%20Lecture%20Notes.md), [workshop](week2/Week%202%20Workshop%20-%20Variables%20and%20Datatypes.md) |
-| 3 | Operators, control flow, loops, and exception handling | [Lecture notes](week3/Week%203%20Lecture%20Notes.md), [workshop](week3/Week%203%20Workshop%20-%20Operators%2C%20Control%20Flow%20and%20Exception%20Handling.md), [project README](week3/README.md) |
-| 4 | Classes, objects, fields, methods, constructors, and debugging | [Lecture notes](week4/Week%204%20Lecture%20Notes.md), [workshop](week4/Week%204%20Workshop%20-%20Class%20Object%20Method%20Constructor.md) |
-| 5 | Encapsulation, inheritance, polymorphism, and abstraction | [Lecture notes](week5/Week%205%20Lecture%20Notes.md), [workshop](week5/Week%205%20Workshop%20-%20OOP%20Principles.md) |
-
-## Runnable projects
-
-Run a project from the repository root with `dotnet run --project <project-file>`. For example:
-
-```powershell
-dotnet run --project .\week5\OOPPrinciples\OOPPrinciples.csproj
-```
-
-Available console projects:
-
-| Project | Topics | Run command |
-| --- | --- | --- |
-| `week1\ConsoleApp1` | Introductory console application | `dotnet run --project .\week1\ConsoleApp1\ConsoleApp1.csproj` |
-| `week1\PersonalDetails` | Personal details and introductory output | `dotnet run --project .\week1\PersonalDetails\PersonalDetails.csproj` |
-| `week3\OperatorsAndControlFlow` | Operators, decisions, loops, and exceptions | `dotnet run --project .\week3\OperatorsAndControlFlow\OperatorsAndControlFlow.csproj` |
-| `week4\ClassObjectMethods` | Classes, methods, constructors, and related examples | `dotnet run --project .\week4\ClassObjectMethods\ClassObjectMethods.csproj` |
-| `week5\OOPPrinciples` | Five examples covering core OOP principles | `dotnet run --project .\week5\OOPPrinciples\OOPPrinciples.csproj` |
-
-Each project can also be built without running:
-
-```powershell
-dotnet build .\week5\OOPPrinciples\OOPPrinciples.csproj
-```
-
-Change the project path to build a different project. Week 2 is currently presented as lecture and workshop documents rather than a standalone project.
-
-## Week 5 OOP workshop overview
-
-The `week5\OOPPrinciples` application runs examples for:
-
-1. **Encapsulation:** a `BankAccount` protects its balance and validates deposits and withdrawals.
-2. **Inheritance:** `Car` and `Motorcycle` reuse behavior from a vehicle base class.
-3. **Polymorphism:** overloaded printer methods and overridden teacher behavior.
-4. **Abstraction:** concrete vehicle types implement abstract engine operations.
-5. **Combined OOP:** an electronics store keeps `Laptop` and `Smartphone` objects through a shared abstract base type.
-
-The source files and `Program.cs` are in [week5/OOPPrinciples](week5/OOPPrinciples).
+| Week | Topics                                                                     | Learning material                                                                                                                                                                                                                                                            |
+| ---- | -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1    | C# and .NET introduction, setup, first programs                            | [Lecture notes](week1/Week%201%20Lecture%20Notes.md), [setup guide](week1/CSharp-DotNet-Setup.md), [syntax cheatsheet for Java programmers](week1/CSharp-Java-Syntax-Cheatsheet.md), [workshop](week1/Workshop%201%20-%20Personal%20Details%20and%20Motivational%20Quote.md) |
+| 2    | C# syntax, variables, data types, strings, arrays, and generic collections | [Lecture notes](week2/Week%202%20Lecture%20Notes.md), [workshop](week2/Week%202%20Workshop%20-%20Variables%20and%20Datatypes.md)                                                                                                                                             |
+| 3    | Operators, control flow, loops, and exception handling                     | [Lecture notes](week3/Week%203%20Lecture%20Notes.md), [workshop](week3/Week%203%20Workshop%20-%20Operators%2C%20Control%20Flow%20and%20Exception%20Handling.md), [project README](week3/README.md)                                                                           |
+| 4    | Classes, objects, fields, methods, constructors, and debugging             | [Lecture notes](week4/Week%204%20Lecture%20Notes.md), [workshop](week4/Week%204%20Workshop%20-%20Class%20Object%20Method%20Constructor.md)                                                                                                                                   |
+| 5    | Encapsulation, inheritance, polymorphism, and abstraction                  | [Lecture notes](week5/Week%205%20Lecture%20Notes.md), [workshop](week5/Week%205%20Workshop%20-%20OOP%20Principles.md)                                                                                                                                                        |
 
 ## Suggested study workflow
 
